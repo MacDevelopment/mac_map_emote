@@ -1,1 +1,1 @@
-Plays /e map when the pause menu opens, and stops it when you close the menu.
+This simple FiveM script plays the emote, /e map, via RP Emotes, when the pause menu is opened and stops it when it's closed.
